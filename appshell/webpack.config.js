@@ -29,8 +29,8 @@ module.exports = {
     new ModuleFederationPlugin({
       name: 'AppShell',
       remotes: {
-        ProductsApp: 'ProductsApp@http://localhost:8080/remoteEntry.js',
-        DashboardApp: 'DashboardApp@http://localhost:8082/remoteEntry.js',
+        ProductsApp: 'Products@http://localhost:8080/remoteEntry.js',
+        DashboardApp: 'Dashboard@http://localhost:8082/remoteEntry.js',
       },
       shared: {
         react: {

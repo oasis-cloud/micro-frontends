@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
-import ProductsApp from 'ProductsApp/ProductsApp';
-import DashboardApp from 'DashboardApp/DashboardApp';
+import ProductsApp from 'ProductsApp/App';
+import DashboardApp from 'DashboardApp/App';
 
 const App = () => {
   return (
